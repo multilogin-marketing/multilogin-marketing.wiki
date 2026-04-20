@@ -10,7 +10,8 @@
 
 ## Quick Links
 
-- [multilogin.com](https://multilogin.com)
+- [Multilogin Review 2026](https://github.com/multilogin-marketing/multilogin-marketing)
+- [Multilogin Website](https://multilogin.com)
 - [Pricing](https://multilogin.com/pricing/)
 - [Blog](https://multilogin.com/blog/)
 - [System Status](https://status.multilogin.com/)
