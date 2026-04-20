@@ -1,4 +1,4 @@
-# Welcome to the Multilogin Marketing Wiki
+# Welcome to the Multilogin Wiki
 
 This wiki covers everything about Multilogin — use cases, platform guides, comparisons, and resources for social media managers and creators.
 
