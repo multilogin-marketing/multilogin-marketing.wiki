@@ -1,1 +1,13 @@
-Welcome to the multilogin-marketing wiki!
+# Welcome to the Multilogin Marketing Wiki
+
+This wiki covers everything about Multilogin — use cases, platform guides, comparisons, and resources for social media managers and creators.
+
+## Pages
+
+- 📖 [[What Can You Do with Multilogin?]] — use cases, platform guides, comparisons, and proxy bundles
+- 🎓 [[Academy]] — real-world workflows and step-by-step guides for managing accounts with Multilogin
+- 📚 [[Glossary]] — key terms explained: cloud phones, browser profiles, fingerprinting, proxies, and more
+
+---
+
+[multilogin.com](https://multilogin.com) | [Pricing](https://multilogin.com/pricing/) | [Help Center](https://multilogin.com/help/) | [Blog](https://multilogin.com/blog/)
