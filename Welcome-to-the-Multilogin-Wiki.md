@@ -10,4 +10,10 @@ This wiki covers everything about Multilogin — use cases, platform guides, com
 
 ---
 
-[multilogin.com](https://multilogin.com) | [Pricing](https://multilogin.com/pricing/) | [Help Center](https://multilogin.com/help/) | [Blog](https://multilogin.com/blog/)
+---
+
+🌐 [multilogin.com](https://multilogin.com) | 💰 [Pricing](https://multilogin.com/pricing/) | 🛟 [Help Center](https://multilogin.com/help/) | 📝 [Blog](https://multilogin.com/blog/)
+
+🇧🇷 [Português](https://multilogin.com/pt-br/) | 🇷🇺 [Русский](https://multilogin.com/ru-ru/) | 🇻🇳 [Tiếng Việt](https://multilogin.com/vi-vn/)
+
+---
