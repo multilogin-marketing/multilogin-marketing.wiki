@@ -1,5 +1,3 @@
-# What Can You Do with Multilogin?
-
 Multilogin is an all-in-one platform for social media managers, creators, and teams who need to run multiple accounts without the chaos.
 
 Each mobile account runs in its own Android cloud phone. Each web account runs in its own browser profile. Everything is managed from one dashboard — no physical devices, no juggling separate tools.
