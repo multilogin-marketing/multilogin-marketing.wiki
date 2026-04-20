@@ -4,6 +4,7 @@
 - 📖 [[What Can You Do with Multilogin?]]
 - 🎓 [[Academy]]
 - 📚 [[Glossary]]
+- 🚀 [[Use Cases]]
 
 ---
 
@@ -11,6 +12,8 @@
 
 - 🌐 [multilogin.com](https://multilogin.com)
 - 💰 [Pricing](https://multilogin.com/pricing/)
+- 🛟 [Help Center](https://multilogin.com/help/)
+- 📝 [Blog](https://multilogin.com/blog/)
 - 📊 [System Status](https://status.multilogin.com/)
 
 ---
