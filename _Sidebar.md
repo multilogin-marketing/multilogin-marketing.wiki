@@ -2,9 +2,9 @@
 
 - [[Home]]
 - [[What Can You Do with Multilogin?]]
+- [[Use Cases]]
 - [[Academy]]
 - [[Glossary]]
-- [[Use Cases]]
 
 ---
 
