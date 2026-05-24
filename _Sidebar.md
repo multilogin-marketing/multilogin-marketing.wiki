@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[What Can You Do with Multilogin?]]
+- [[Multilogin Review 2026]]
 - [[Use Cases]]
 - [[Academy]]
 - [[Glossary]]
