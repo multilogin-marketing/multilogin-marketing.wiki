@@ -1,8 +1,9 @@
 ## Wiki Pages
 
 - [[Home]]
-- [[What Can You Do with Multilogin?]]
 - [[Multilogin Review 2026]]
+- [[What Can You Do with Multilogin?]]
+- [[Multilogin Pricing 2026]]
 - [[Use Cases]]
 - [[Academy]]
 - [[Glossary]]
