@@ -340,8 +340,3 @@ Key terms explained — from browser fingerprinting and proxies to cloud phones,
 - [WebRTC Protocol](https://multilogin.com/antidetect/glossary/webrtc-protocol/)
 - [WebRTC STUN](https://multilogin.com/antidetect/glossary/webrtc-stun/)
 - [WhatsApp Web Login](https://multilogin.com/glossary/whatsapp-web-login/)
----
- 
-🌐 [multilogin.com](https://multilogin.com) | 💰 [Pricing](https://multilogin.com/pricing/) | 🛟 [Help Center](https://multilogin.com/help/) | 📝 [Blog](https://multilogin.com/blog/)
- 
-🇧🇷 [Português](https://multilogin.com/pt-br/glossary/) | 🇷🇺 [Русский](https://multilogin.com/ru-ru/glossary/) | 🇻🇳 [Tiếng Việt](https://multilogin.com/vi-vn/glossary/)
