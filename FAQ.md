@@ -43,8 +43,3 @@ You can choose from about 30 device types across 12 brands, on Android versions 
  
 **Do cloud phones include proxies?**
 Yes. Each cloud phone uses built-in mobile-grade residential proxies, with the IP and geolocation matched to the device. You pick a country or region for each account.
- 
-## Learn more
- 
-- [Multilogin Pricing](https://github.com/multilogin-marketing/multilogin-pricing)
-- [Full Multilogin overview](https://github.com/multilogin-marketing)
