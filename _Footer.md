@@ -11,4 +11,3 @@
 
 **🌍 Languages**
 🇧🇷 [Português](https://multilogin.com/pt-br/) | 🇷🇺 [Русский](https://multilogin.com/ru-ru/) | 🇻🇳 [Tiếng Việt](https://multilogin.com/vi-vn/)
----
