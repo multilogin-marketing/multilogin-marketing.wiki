@@ -2,9 +2,11 @@
 
 - [[Home]]
 - [[Multilogin Review 2026]]
-- [[What Can You Do with Multilogin?]]
+- [[What Can You Do with Multilogin]]
 - [[Multilogin Pricing 2026]]
+- [[What Can You Do with Multilogin]]
 - [[Use Cases]]
+- [[Cloud Phone for Social Media Marketing]]
 - [[Academy]]
 - [[Glossary]]
 
