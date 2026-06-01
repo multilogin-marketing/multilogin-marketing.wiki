@@ -1,3 +1,5 @@
+# How Much Does Multilogin Cost? Multilogin Pricing 2026
+
 You can test the platform first with a 3-day trial for **$2**.
 
 Multilogin pricing starts at **$7.08 per month** when you bill annually. That entry plan (Pro 10) gives you 10 browser profiles, 1 GB of residential proxy traffic, and 60 mobile minutes every month.
