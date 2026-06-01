@@ -29,7 +29,7 @@ Business plans scale from 300 up to 10,000 profiles in steps, so you pick the si
  
 ## What each plan includes
  
-- **Trial ($2):** 5 browser profiles, 200 MB proxy traffic, 60 mobile minutes (all one-time). API access included.
+- **Trial ($2):** 5 browser profiles, 200 MB proxy traffic, 60 mobile minutes (all one-time). No API.
 - **Pro 10:** 10 browser profiles, 1 GB proxy traffic, 60 mobile minutes/month. API access, no team seats.
 - **Pro 50:** 50 browser profiles, 3 GB proxy traffic, 75 mobile minutes/month. API access, no team seats.
 - **Pro 100:** 100 browser profiles, 5 GB proxy traffic, 150 mobile minutes/month. API access, 2 team seats.
