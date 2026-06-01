@@ -162,9 +162,3 @@ Every Multilogin plan includes residential proxy traffic. Mobile-grade proxies f
 ## Browse the Full Index of Use Cases
  
 For a complete list of platforms, workflows, proxy bundles by country, affiliate network reviews, and more — see the [[Use Cases]] page.
- 
----
- 
-🌐 [multilogin.com](https://multilogin.com) | 💰 [Pricing](https://multilogin.com/pricing/) | 🛟 [Help Center](https://multilogin.com/help/) | 📝 [Blog](https://multilogin.com/blog/)
- 
-🇧🇷 [Português](https://multilogin.com/pt-br/) | 🇷🇺 [Русский](https://multilogin.com/ru-ru/) | 🇻🇳 [Tiếng Việt](https://multilogin.com/vi-vn/)
