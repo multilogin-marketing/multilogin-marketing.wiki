@@ -9,6 +9,20 @@ Multilogin lets you run many social media and business accounts safely from one 
 > With Multilogin you can manage dozens or hundreds of social media, e-commerce, and business accounts from one dashboard. You run mobile accounts on real Android cloud phones and web accounts in browser profiles, all in the same place. Each account lives in its own isolated profile with a matched IP and geolocation, so accounts stay separate and avoid the links and bans that come from sharing one device.
  
 ---
+
+## How people actually use it
+ 
+Based on user interviews, here is what teams do with Multilogin most often:
+ 
+| Who | What they use Multilogin for |
+|---|---|
+| Social media managers and creators | Manage multiple TikTok, Instagram, Facebook, and creator accounts so each one looks like a separate real user. Managers and creators produce and distribute large amounts of content, including AI-generated posts, videos, and replies, across many accounts at the same time. With one isolated profile per account, a matched location, and persistent sessions that warm accounts up naturally. |
+| Marketing and ad agencies | Run many client social accounts from one dashboard without mixing them. Agencies manage paid campaigns (for example, Facebook and TikTok ads) for dozens of clients across different niches and regions. |
+| E-commerce and dropshipping sellers | Keep multiple shop and marketplace accounts unlinked to avoid bans |
+| Local and multi-location businesses | Manage several Google Business and listing profiles from one office |
+| Distributed teams | Let members across different countries work on the same accounts with controlled access |
+ 
+The common thread across all of them: they run multiple accounts and need each one to stay separate, consistent, and ban-free.
  
 ## Run Multiple Social Media Accounts
  
